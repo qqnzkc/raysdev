@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Процесс и предварительная смета — RaysDev</title>
+  <meta name="description" content="Как устроен процесс RaysDev: бриф, прототип, фиксированная смета, запуск и 1 месяц гарантийных правок. Интерактивный предварительный расчёт стоимости." />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="RaysDev — на главную"><img src="assets/logo.png" alt="Логотип RaysDev" width="40" height="40" /><span>RaysDev</span></a>
+    <nav class="site-nav" data-site-nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="process.html" aria-current="page">Смета</a><a href="templates.html">Шаблоны</a><a href="cases.html">Кейсы</a><a href="faq.html">FAQ</a><a href="contact.html">Контакты</a></nav>
+    <a class="btn btn-sm header-cta" href="contact.html">Заявка →</a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">Процесс / прозрачная смета</span>
+        <h1 class="hero-title">Сначала цена. Потом старт.</h1>
+        <p class="hero-lead">Никакой оплаты «потому что договорились». До начала работ фиксируем объём, срок, состав результата и итоговую сумму.</p>
+        <div class="button-row"><a class="btn" href="#calculator">Собрать предварительную смету ↓</a><a class="btn btn-outline" href="services.html">Смотреть услуги</a></div>
+      </div>
+      <aside class="hero-panel">
+        <div class="panel-label">Что остаётся у вас</div>
+        <div class="panel-big">Цена, срок, состав работ и доступы.</div>
+        <ul class="panel-list"><li><span>Прототип</span><strong>до оплаты</strong></li><li><span>Гарантийные правки</span><strong>1 месяц</strong></li><li><span>Оплата</span><strong>по счёту</strong></li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><h2 class="section-title">Как устроена работа</h2><p class="section-sub">От короткого брифа до запуска без хаоса и скрытых этапов.</p></div></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Этап</th><th>Что происходит</th><th>Результат</th><th>Срок</th></tr></thead>
+          <tbody>
+            <tr><td><strong>01 / Бриф</strong></td><td>Ниша, задача, примеры, материалы, ограничения по срокам.</td><td>Понятный запрос и список вопросов.</td><td>15–30 минут</td></tr>
+            <tr><td><strong>02 / Прототип</strong></td><td>Структура первого экрана или логика бота. Без финальной вёрстки.</td><td>Схема решения и состав работ.</td><td>1–2 дня</td></tr>
+            <tr><td><strong>03 / Смета</strong></td><td>Фиксируем цену, срок и что именно входит/не входит.</td><td>Счёт или договорённая смета.</td><td>в тот же день</td></tr>
+            <tr><td><strong>04 / Сборка</strong></td><td>Дизайн/вёрстка, бот, интеграции, проверка на телефоне и ПК.</td><td>Рабочая версия на тестовом адресе.</td><td>по смете</td></tr>
+            <tr><td><strong>05 / Запуск</strong></td><td>Домен, SSL, хостинг, доступы и инструкция. 1 месяц правок.</td><td>Запущенный проект и передача.</td><td>в день запуска</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="calculator">
+    <div class="container">
+      <div class="section-head"><div><h2 class="section-title">Предварительный расчёт</h2><p class="section-sub">Ориентир по стартовой цене. Финальная сумма подтверждается после брифа и не меняется без согласования.</p></div></div>
+
+      <div class="calculator">
+        <div class="calc-controls">
+          <div class="field">
+            <label for="estimateService">Услуга</label>
+            <select id="estimateService">
+              <option data-price="5000">Лендинг под ключ</option>
+              <option data-price="10000">Корпоративный сайт</option>
+              <option data-price="15000">Интернет-магазин</option>
+              <option data-price="4000">Сайт-квиз</option>
+              <option data-price="3000">Редизайн и доработка</option>
+              <option data-price="3500">Бот-воронка</option>
+              <option data-price="7000">Бот-магазин</option>
+              <option data-price="5000">Бот для записи</option>
+              <option data-price="12000">Telegram Mini App</option>
+              <option data-price="5000">Бот техподдержки</option>
+              <option data-price="3500">Интеграция с CRM</option>
+              <option data-price="4000">Парсинг данных</option>
+              <option data-price="6000">ИИ-ассистент</option>
+              <option data-price="2500">Автоуведомления в Telegram</option>
+              <option data-price="1500">Перенос на сервер / SSL</option>
+              <option data-price="10000">Нестандартный проект</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="estimateComplexity">Объём / сложность</label>
+            <select id="estimateComplexity">
+              <option data-multiplier="1">Стандартный объём</option>
+              <option data-multiplier="1.25">Расширенный состав (+25%)</option>
+              <option data-multiplier="1.6">Сложный сценарий / интеграции (+60%)</option>
+            </select>
+          </div>
+          <fieldset class="field">
+            <legend>Дополнительно</legend>
+            <div class="check-grid">
+              <label class="check-item"><input type="checkbox" data-estimate-option value="Структура и тексты" data-price="2000" />Структура и тексты</label>
+              <label class="check-item"><input type="checkbox" data-estimate-option value="Базовое SEO" data-price="2500" />Базовое SEO</label>
+              <label class="check-item"><input type="checkbox" data-estimate-option value="Срочный запуск" data-price="2000" />Срочный запуск</label>
+              <label class="check-item"><input type="checkbox" data-estimate-option value="Дополнительная страница" data-price="1500" />Дополнительная страница</label>
+              <label class="check-item"><input type="checkbox" data-estimate-option value="Техническое сопровождение" data-price="1000" data-per-month="true" />Техническое сопровождение</label>
+            </div>
+          </fieldset>
+          <p class="notice" style="margin:0;"><strong>Не входит автоматически:</strong> домен, хостинг, платные сторонние сервисы, официальная регистрация рекламы и платные лицензии.</p>
+        </div>
+        <aside class="calc-result" aria-live="polite">
+          <div class="panel-label" style="border-color:rgba(255,255,255,.35);color:#bdbdbd;">Ваша предварительная смета</div>
+          <div class="result-total" id="estimateTotal">от 5 000 ₽</div>
+          <div id="estimateMonthly" class="mono" style="color:#d2d2d2;">без ежемесячных платежей</div>
+          <ul class="result-lines" id="estimateLines"></ul>
+          <a class="btn btn-invert btn-wide" id="estimateTelegramLink" href="https://t.me/RaysDevelopment" target="_blank" rel="noopener">Отправить расчёт в Telegram →</a>
+          <p style="margin:18px 0 0;color:#a9a9a9;font-size:12px;">Расчёт носит информационный характер и не является публичной офертой по ст. 437 ГК РФ.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><h2 class="section-title">Оплата и гарантии</h2><p class="section-sub">Без длинных договоров ради простого лендинга — но с понятной фиксацией условий.</p></div></div>
+      <div class="card-grid">
+        <article class="card"><div class="card-index">01 / ДО ОПЛАТЫ</div><h3>Сначала смета</h3><p>Вы получаете состав работ, срок и итоговую сумму. Если всё устраивает — переходим к оплате по счёту.</p><div class="card-foot"><span class="mono">NO SURPRISES</span></div></article>
+        <article class="card"><div class="card-index">02 / В РАБОТЕ</div><h3>Промежуточная проверка</h3><p>Перед финальным запуском согласуем правки и проверяем ключевые сценарии вместе.</p><div class="card-foot"><span class="mono">ПК + MOBILE</span></div></article>
+        <article class="card"><div class="card-index">03 / ПОСЛЕ ЗАПУСКА</div><h3>Один месяц гарантии</h3><p>Бесплатно исправляем ошибки, которые относятся к запущенной работе. Новые задачи — отдельно.</p><div class="card-foot"><span class="mono">30 ДНЕЙ</span></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container"><div class="footer-grid"><div><div class="footer-brand">RaysDev</div><p>Сайты, Telegram-боты и автоматизация для бизнеса.</p></div><div><h3>Разделы</h3><ul><li><a href="services.html">Услуги</a></li><li><a href="templates.html">Шаблоны</a></li><li><a href="cases.html">Демо-кейсы</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h3>Контакты</h3><ul><li><a href="https://t.me/RaysDevelopment" target="_blank" rel="noopener">@RaysDevelopment</a></li><li><a href="https://t.me/ReRaysBot" target="_blank" rel="noopener">@ReRaysBot</a></li></ul></div><div><h3>Условия</h3><ul><li><a href="payment.html">Оплата и реквизиты</a></li><li><a href="faq.html#legal">Ст. 437 ГК РФ</a></li><li><a href="sitemap.xml">Карта сайта</a></li></ul></div></div><div class="footer-bottom"><span>© <span data-current-year></span> RaysDev</span><span>0+ · Не является публичной офертой</span><span>Без сбора персональных данных</span></div></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Демо-кейсы RaysDev — сайты, боты и автоматизация</title>
+  <meta name="description" content="Шесть реалистичных демо-сценариев RaysDev: сайт автосервиса, бот записи, интеграция с CRM, Mini App, квиз и отчётность в Telegram. Без выдуманных клиентов и цифр." />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="RaysDev — на главную"><img src="assets/logo.png" alt="Логотип RaysDev" width="40" height="40" /><span>RaysDev</span></a>
+    <nav class="site-nav" data-site-nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="process.html">Смета</a><a href="templates.html">Шаблоны</a><a href="cases.html" aria-current="page">Кейсы</a><a href="faq.html">FAQ</a><a href="contact.html">Контакты</a></nav>
+    <a class="btn btn-sm header-cta" href="contact.html">Заявка →</a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero-grid no-panel">
+      <div class="hero-copy">
+        <span class="kicker">Демо-кейсы / без фикции</span>
+        <h1 class="hero-title">Как собирается результат.</h1>
+        <p class="hero-lead">Все карточки ниже — демонстрационные сценарии, а не выдуманные клиенты. Они показывают подход: задача, решение, стек и границы результата.</p>
+        <div class="button-row"><a class="btn" href="contact.html">Обсудить вашу задачу →</a><a class="btn btn-outline" href="services.html">Смотреть услуги</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div><h2 class="section-title">Сценарии</h2><p class="section-sub">Найдено: <strong id="caseCount">6 / 6</strong>. Фильтруйте по типу решения.</p></div>
+      </div>
+      <div class="toolbar" role="search">
+        <input class="search-input" id="caseSearch" type="search" placeholder="Поиск: сайт, бот, CRM, Mini App…" aria-label="Поиск по кейсам" />
+        <div class="filter-buttons" aria-label="Фильтр кейсов">
+          <button class="filter-btn active" type="button" data-case-filter data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter-btn" type="button" data-case-filter data-filter="site" aria-pressed="false">Сайты</button>
+          <button class="filter-btn" type="button" data-case-filter data-filter="bot" aria-pressed="false">Боты</button>
+          <button class="filter-btn" type="button" data-case-filter data-filter="auto" aria-pressed="false">Автоматизация</button>
+        </div>
+      </div>
+      <p class="empty-state" id="casesEmpty">Ничего не найдено. Измените запрос или фильтр.</p>
+
+      <div class="case-grid">
+        <article class="case-card" data-case-item data-type="site">
+          <div class="case-visual"><span class="case-type">Demo / Site</span><div class="case-big">Авто<br />сервис</div><div class="mono">LANDING + PRICE</div></div>
+          <div class="case-body"><h3>Сайт автосервиса с открытым прайсом</h3><p><strong>Задача:</strong> показать услуги, цены и записать клиента без сложной CMS.</p><p><strong>Решение:</strong> одностраничник, таблица цен, CTA в Telegram, адрес и гарантии.</p><div class="tag-row"><span class="tag">HTML/CSS</span><span class="tag">Адаптив</span><span class="tag">Telegram CTA</span><span class="tag">от 5 000 ₽</span></div></div>
+        </article>
+
+        <article class="case-card" data-case-item data-type="bot">
+          <div class="case-visual light"><span class="case-type">Demo / Bot</span><div class="case-big">Запись<br />24/7</div><div class="mono">BOOKING BOT</div></div>
+          <div class="case-body"><h3>Бот для записи и напоминаний</h3><p><strong>Задача:</strong> убрать ручную переписку по времени визита.</p><p><strong>Решение:</strong> выбор услуги, мастера и слота, напоминание клиенту, уведомление владельцу.</p><div class="tag-row"><span class="tag">Telegram</span><span class="tag">FSM</span><span class="tag">Уведомления</span><span class="tag">от 5 000 ₽</span></div></div>
+        </article>
+
+        <article class="case-card" data-case-item data-type="auto">
+          <div class="case-visual"><span class="case-type">Demo / Automation</span><div class="case-big">Ноль<br />копипаста</div><div class="mono">CRM + SHEETS</div></div>
+          <div class="case-body"><h3>Заявки с сайта в Google Таблицы</h3><p><strong>Задача:</strong> перестать переносить лиды из чата в таблицу вручную.</p><p><strong>Решение:</strong> вебхук заявки, нормализация строки, ежедневная сводка в Telegram владельца.</p><div class="tag-row"><span class="tag">Webhook</span><span class="tag">Google Sheets</span><span class="tag">Telegram</span><span class="tag">от 3 500 ₽</span></div></div>
+        </article>
+
+        <article class="case-card" data-case-item data-type="bot">
+          <div class="case-visual light"><span class="case-type">Demo / Mini App</span><div class="case-big">Каталог<br />внутри TG</div><div class="mono">MINI APP</div></div>
+          <div class="case-body"><h3>Mini App с каталогом услуг</h3><p><strong>Задача:</strong> дать клиенту быстрый интерфейс без установки приложения.</p><p><strong>Решение:</strong> адаптивный каталог внутри Telegram, карточка услуги, запрос расчёта в один тап.</p><div class="tag-row"><span class="tag">Mini App</span><span class="tag">UI</span><span class="tag">Авторизация</span><span class="tag">от 12 000 ₽</span></div></div>
+        </article>
+
+        <article class="case-card" data-case-item data-type="site">
+          <div class="case-visual"><span class="case-type">Demo / Quiz</span><div class="case-big">5 вопросов<br />к заявке</div><div class="mono">QUIZ LANDING</div></div>
+          <div class="case-body"><h3>Сайт-квиз вместо длинной анкеты</h3><p><strong>Задача:</strong> повысить понятность запроса до обращения к менеджеру.</p><p><strong>Решение:</strong> короткий сценарий из 4–6 вопросов, мгновенная выгрузка ответов в Telegram.</p><div class="tag-row"><span class="tag">Quiz</span><span class="tag">JS</span><span class="tag">Без формы</span><span class="tag">от 4 000 ₽</span></div></div>
+        </article>
+
+        <article class="case-card" data-case-item data-type="auto">
+          <div class="case-visual light"><span class="case-type">Demo / Monitoring</span><div class="case-big">Отчёт<br />каждый день</div><div class="mono">DAILY SUMMARY</div></div>
+          <div class="case-body"><h3>Ежедневная сводка владельцу</h3><p><strong>Задача:</strong> держать продажи и заявки в одном сообщении без входа в пять сервисов.</p><p><strong>Решение:</strong> сбор событий, короткая сводка в Telegram в заданное время, ошибки — отдельно.</p><div class="tag-row"><span class="tag">Automation</span><span class="tag">Schedule</span><span class="tag">Telegram</span><span class="tag">от 2 500 ₽</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container"><div class="footer-grid"><div><div class="footer-brand">RaysDev</div><p>Портфолио без фикции: демонстрационные сценарии и согласованные реальные проекты.</p></div><div><h3>Разделы</h3><ul><li><a href="services.html">Услуги</a></li><li><a href="process.html">Смета</a></li><li><a href="templates.html">Шаблоны</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h3>Контакты</h3><ul><li><a href="https://t.me/RaysDevelopment" target="_blank" rel="noopener">@RaysDevelopment</a></li><li><a href="https://t.me/ReRaysBot" target="_blank" rel="noopener">@ReRaysBot</a></li></ul></div><div><h3>Условия</h3><ul><li><a href="payment.html">Оплата и реквизиты</a></li><li><a href="faq.html#legal">Ст. 437 ГК РФ</a></li><li><a href="sitemap.xml">Карта сайта</a></li></ul></div></div><div class="footer-bottom"><span>© <span data-current-year></span> RaysDev</span><span>0+ · Не является публичной офертой</span><span>Без сбора персональных данных</span></div></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
