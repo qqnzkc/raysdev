@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ink-950 font-body text-mist antialiased;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(109, 93, 251, 0.4);
+    color: #fff;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-mist;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Видимый фокус для клавиатуры */
+  :focus-visible {
+    outline: 2px solid rgba(143, 130, 255, 0.9);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  /* Скроллбар */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0D11;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #242B38;
+    border-radius: 8px;
+    border: 2px solid #0B0D11;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #39424f;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-shell px-5 sm:px-8 lg:px-10;
+  }
+
+  .gradient-text {
+    background: linear-gradient(115deg, #8F82FF 0%, #6D5DFB 45%, #5A8BFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2.5 rounded-full
+      font-semibold tracking-[-0.01em] transition-all duration-300
+      disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent text-white shadow-glow hover:-translate-y-0.5 hover:bg-accent-light
+      hover:shadow-[0_0_0_1px_rgba(143,130,255,0.35),0_18px_50px_-12px_rgba(109,93,251,0.55)]
+      active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply btn border border-white/[0.12] bg-white/[0.035] text-mist hover:-translate-y-0.5
+      hover:border-white/25 hover:bg-white/[0.07] active:translate-y-0;
+  }
+
+  .btn-ghost {
+    @apply btn text-mist-dim hover:text-mist;
+  }
+
+  .btn-lg {
+    @apply h-[54px] px-8 text-[1.02rem];
+  }
+
+  .btn-md {
+    @apply h-12 px-6 text-[0.97rem];
+  }
+
+  .btn-sm {
+    @apply h-10 px-5 text-[0.9rem];
+  }
+
+  .card {
+    @apply rounded-card border border-white/[0.08] bg-ink-850 shadow-card;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-[400ms] hover:-translate-y-1 hover:border-accent/30
+      hover:shadow-[0_0_0_1px_rgba(109,93,251,0.18),0_28px_60px_-24px_rgba(109,93,251,0.28)];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.04]
+      px-4 py-2 text-[0.85rem] font-medium text-mist-dim;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-white/[0.09] bg-ink-900 px-5 py-3.5 text-[1rem]
+      text-mist placeholder:text-mist-faint transition-colors duration-200
+      focus:border-accent/60 focus:bg-ink-850 focus:outline-none;
+  }
+
+  .label {
+    @apply mb-2 block text-[0.92rem] font-semibold text-mist-dim;
+  }
+
+  .section-pad {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[0.82rem] font-semibold uppercase
+      tracking-[0.18em] text-accent-light;
+  }
+
+  .hairline-top {
+    background-image: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    background-size: 100% 1px;
+    background-repeat: no-repeat;
+    background-position: top;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+  }
+
+  .grid-glow {
+    background-image:
+      radial-gradient(ellipse 60% 50% at 50% 0%, rgba(109, 93, 251, 0.12), transparent 70%),
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 100% 100%, 56px 56px, 56px 56px;
+  }
+}
+
+/* Доступность: уважаем prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Компактный первый экран на невысоких десктопах (ноутбуки 768–860px по высоте):
+   CTA-кнопки и цена остаются в первом экране */
+@media (min-width: 1024px) and (max-height: 880px) {
+  .hero-section {
+    padding-top: 5.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.2rem, 3.1vw, 3.35rem);
+    margin-top: 1.15rem;
+  }
+
+  .hero-section .text-lead {
+    margin-top: 1.15rem;
+    font-size: 1.06rem;
+    line-height: 1.6;
+  }
+}
